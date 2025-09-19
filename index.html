@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amada Adrii ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Merriweather:wght@300;400&family=Great+Vibes&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.0/dist/confetti.browser.min.js"></script>
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <main>
+        <section id="welcome" class="page-section">
+            <div class="content-wrapper">
+                <h1 class="fade-in-up">¡Feliz 21 de septiembre! 🌼</h1>
+                <h2 class="fade-in-up">Un regalo especial para ti, Adrii</h2>
+                <button id="giftBtn" class="btn-principal fade-in-up">Abreme</button>
+                <button id="toggleMusic" class="btn-principal fade-in-up">Pausar música</button>
+            </div>
+        </section>
+
+        <section id="flowers" class="page-section">
+            <h2 class="fade-in-up">Eres mi luz</h2>
+            <div class="flower-container fade-in-up"></div>
+            <div class="button-group fade-in-up">
+                <button data-scroll-to="letter" class="btn-principal">Continuar</button>
+                <button data-scroll-to="welcome" class="btn-principal">Volver al inicio</button>
+            </div>
+        </section>
+
+        <section id="letter" class="page-section">
+            <div class="letter-card slide-in-left">
+                <p>Querida <strong style="color: var(--color-dorado-claro);">Adrii</strong>,</p>
+                <p>Este 21 de septiembre quise regalarte algo único, un pedacito de mi corazón en forma de flores digitales. Tu alegría, tu amistad y tu luz hacen mis días más brillantes. Gracias por cada risa, cada momento y por ser tú.</p>
+                <p>Con todo mi cariño,</p>
+                <p><strong style="color: var(--color-dorado-claro);">tu pendejo amigo Jonathan</strong></p>
+            </div>
+            <div class="button-group slide-in-left">
+                <button data-scroll-to="interactive" class="btn-principal">Descubre más sorpresas</button>
+                <button data-scroll-to="welcome" class="btn-principal">Volver al inicio</button>
+            </div>
+        </section>
+
+        <section id="interactive" class="page-section">
+            <h3 class="fade-in-up">Un poema para ti...</h3>
+            <div class="typewriter-container fade-in-up">
+                <div id="typewriter-text"></div>
+            </div>
+            <div class="button-group fade-in-up">
+                <button id="confettiBtn" class="btn-principal">¡Sorpresa!</button>
+                <button data-scroll-to="goodbye" class="btn-principal">Finalizar</button>
+                <button data-scroll-to="welcome" class="btn-principal">Volver al inicio</button>
+            </div>
+        </section>
+
+        <section id="goodbye" class="page-section">
+            <h3 class="fade-in-up">Espero que este detalle haya pintado una sonrisa en tu rostro. ¡Feliz 21 de septiembre!</h3>
+            <div class="button-group fade-in-up">
+                <button data-scroll-to="flowers" class="btn-principal">Volver a ver 🌼</button>
+                <button data-scroll-to="welcome" class="btn-principal">Volver al inicio</button>
+            </div>
+        </section>
+    </main>
+
+    <div id="flowerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <p id="modal-text"></p>
+        </div>
+    </div>
+
+    <audio id="background-music" loop>
+        <source src="https://www.chosic.com/wp-content/uploads/2021/07/The_Epic_Hero.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+</body>
+</html>
